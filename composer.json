@@ -1,0 +1,34 @@
+{
+  "name": "mh185/yii2-allswap-address-validator",
+  "description": "Pre-flight multi-chain cryptocurrency address checksum and memo/destination tag validator extension for Yii2.",
+  "type": "yii2-extension",
+  "keywords": [
+    "yii2",
+    "extension",
+    "crypto",
+    "blockchain",
+    "address",
+    "validator",
+    "checksum",
+    "memo",
+    "allswap"
+  ],
+  "homepage": "https://allswap.io/tools/address-validator",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "AllSwap Team",
+      "email": "yaobawu66@gmail.com",
+      "homepage": "https://allswap.io/"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "yiisoft/yii2": "~2.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "allswap\\yii2validator\\": "src/"
+    }
+  }
+}
